@@ -1,16 +1,74 @@
-# React + Vite
+# 🚀 Serverless IT Incident Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A cloud-based IT Incident Management application built using **AWS Lambda, Amazon API Gateway, Amazon DynamoDB, Python, and React.js**.
 
-Currently, two official plugins are available:
+The application provides an interactive dashboard to create, view, update, and delete IT incidents through a serverless backend architecture.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Project Overview
 
-## React Compiler
+The goal of this project is to build a serverless IT operations dashboard that demonstrates how AWS managed services can work together to handle incident management without managing traditional servers.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🏗️ AWS Architecture
 
-## Expanding the ESLint configuration
+```text
+        User
+         |
+         v
+   React.js Frontend
+         |
+         v
+   Amazon API Gateway
+         |
+         v
+     AWS Lambda
+     (Python 3.13)
+         |
+         v
+   Amazon DynamoDB
+   (IncidentTracker)
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend dashboard |
+| JavaScript | Application logic |
+| Python 3.13 | Lambda backend |
+| AWS Lambda | Serverless compute |
+| Amazon API Gateway | REST API |
+| Amazon DynamoDB | NoSQL database |
+| Git & GitHub | Version control |
+
+## ✨ Features Implemented
+
+- **Dashboard:** View incident statistics.
+- **Create Incident:** Register new IT incidents.
+- **View Incidents:** Retrieve incident records from DynamoDB.
+- **Update Incident:** Modify incident details and status.
+- **Delete Incident:** Remove incident records.
+- **Priority Management:** Low, Medium, and High priorities.
+- **Status Tracking:** Open, In Progress, and Resolved.
+- **Refresh:** Retrieve the latest incident records.
+
+## 🔄 Application Workflow
+
+1. User interacts with the React.js dashboard.
+2. Frontend sends HTTP requests to Amazon API Gateway.
+3. API Gateway invokes the AWS Lambda function.
+4. Lambda processes the request using Python and Boto3.
+5. Amazon DynamoDB stores and retrieves incident records.
+6. The API response is displayed on the dashboard.
+
+## ☁️ AWS Configuration
+
+- **AWS Region:** ap-southeast-2 (Sydney)
+- **Lambda Function:** IncidentManagementFunction
+- **DynamoDB Table:** IncidentTracker
+- **API Gateway:** IncidentManagementAPI
+- **API Stage:** dev
+- **Lambda Runtime:** Python 3.13
+
+## 🚦 API Operations
+
+|
