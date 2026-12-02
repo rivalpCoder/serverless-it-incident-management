@@ -71,4 +71,75 @@ The goal of this project is to build a serverless IT operations dashboard that d
 
 ## 🚦 API Operations
 
-|
+| HTTP Method | Operation |
+|---|---|
+| GET | Retrieve incidents |
+| POST | Create an incident |
+| PUT | Update an incident |
+| DELETE | Delete an incident |
+
+## 💻 Run the Frontend Locally
+
+**Prerequisites:**
+- Node.js and npm
+- Git
+- AWS backend already configured
+
+**Step 1 – Clone the repository**
+
+```bash
+git clone https://github.com/rivalpCoder/serverless-it-incident-management.git
+```
+
+**Step 2 – Navigate to the project**
+
+```bash
+cd serverless-it-incident-management
+```
+
+**Step 3 – Install dependencies**
+
+```bash
+npm install
+```
+
+**Step 4 – Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## 📈 Learning Outcomes
+
+Through this hands-on project, I gained practical experience with:
+
+- Building a serverless application using AWS Lambda.
+- Creating REST APIs using Amazon API Gateway.
+- Integrating Python Lambda functions with DynamoDB.
+- Implementing CRUD operations.
+- Connecting a React.js frontend to AWS backend services.
+- Managing project source code using Git and GitHub.
+
+## 🔮 Future Enhancements
+
+- User authentication and role-based access.
+- Incident search and filtering.
+- Email notifications for high-priority incidents.
+- CloudWatch monitoring and logging.
+- Public frontend deployment using AWS Amplify.
+
+## 👨‍💻 Developer
+
+**GitHub:** [rivalpCoder](https://github.com/rivalpCoder)
+
+**Repository:** [Serverless IT Incident Management](https://github.com/rivalpCoder/serverless-it-incident-management)
+
+---
+
+*Built as part of my hands-on AWS Cloud and DevOps learning journey.* 🚀
